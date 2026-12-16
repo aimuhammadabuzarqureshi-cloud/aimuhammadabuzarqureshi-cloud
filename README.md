@@ -19,7 +19,7 @@ Lahore, Pakistan · Remote with Hungarian company
 - **Software Developer — Kiss Péter Pál E.V., Hungary (Remote)**  
   Jul 2026 – Present · AI systems for Hungarian law
 - **IT Manager — Siddiqia**  
-  Mar 2026 – Present · Microsoft 365 and Google Workspace administration
+  May 2026 – Present · Microsoft 365 and Google Workspace administration
 
 ## Previously
 
