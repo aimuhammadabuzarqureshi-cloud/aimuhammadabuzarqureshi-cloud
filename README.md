@@ -37,6 +37,8 @@ Lahore, Pakistan · Remote with a Hungarian company
 | [PackFocus-Bot](https://github.com/muhammadabuzarqureshi/PackFocus-Bot) | Website chat assistant for packaging companies | JavaScript | — |
 | [achivex-search-engine](https://github.com/muhammadabuzarqureshi/achivex-search-engine) | Search engine with its own crawler, index and SEO check | JavaScript | [In your browser](https://muhammadabuzarqureshi.github.io/achivex/) |
 
+**[Past AI Frame](https://muhammadabuzarqureshi.github.io/projects/past-ai-frame.html)** (private code): an automated YouTube history channel. A GitHub Actions pipeline writes, voices, renders and schedules a new Short every day with Gemini and free tools, in [English](https://www.youtube.com/@pastaiframe) and [Urdu](https://www.youtube.com/@pastaiframeurdu).
+
 Additional private work includes `youtube_autopilot`, `EGOM24-News-Publisher`, `Rosta-AI-HRM`, `ai-agent`, and `abuzar-voice-api` — most are Hungarian or personal projects kept private.
 
 ## Latest From My Blog
