@@ -28,15 +28,26 @@ Lahore, Pakistan · Remote with a Hungarian company
 
 ## Selected Public Work
 
-| Project | What it does | Language |
-| --- | --- | --- |
-| [IFF-Sentinel](https://github.com/muhammadabuzarqureshi/IFF-Sentinel) | Attacks your own login server with 14 checks and explains what gets through | Rust, Python |
-| [NullPath](https://github.com/muhammadabuzarqureshi/NullPath) | Encrypted messages, all padded to one size and sent over several paths | Rust |
-| [jarvis-ai-system](https://github.com/muhammadabuzarqureshi/jarvis-ai-system) | Voice and chat assistant that runs AI models on your own computer | Python, JavaScript |
-| [PackFocus-Bot](https://github.com/muhammadabuzarqureshi/PackFocus-Bot) | Website chat assistant for packaging companies | JavaScript |
-| [achivex-search-engine](https://github.com/muhammadabuzarqureshi/achivex-search-engine) | Search engine with its own crawler, index and SEO check | JavaScript |
+| Project | What it does | Language | Try it |
+| --- | --- | --- | --- |
+| [aviation-cybersim](https://github.com/muhammadabuzarqureshi/aviation-cybersim) | Builds aircraft networks and tests them against cyberattacks | JavaScript | [In your browser](https://muhammadabuzarqureshi.github.io/cybersim/) |
+| [IFF-Sentinel](https://github.com/muhammadabuzarqureshi/IFF-Sentinel) | Attacks your own login server with 14 checks and explains what gets through | Rust, Python | [In your browser](https://muhammadabuzarqureshi.github.io/iff-sentinel/) |
+| [NullPath](https://github.com/muhammadabuzarqureshi/NullPath) | Encrypted messages, all padded to one size and sent over several paths | Rust | [In your browser](https://muhammadabuzarqureshi.github.io/nullpath/) |
+| [jarvis-ai-system](https://github.com/muhammadabuzarqureshi/jarvis-ai-system) | Voice and chat assistant that runs AI models on your own computer | Python, JavaScript | — |
+| [PackFocus-Bot](https://github.com/muhammadabuzarqureshi/PackFocus-Bot) | Website chat assistant for packaging companies | JavaScript | — |
+| [achivex-search-engine](https://github.com/muhammadabuzarqureshi/achivex-search-engine) | Search engine with its own crawler, index and SEO check | JavaScript | [In your browser](https://muhammadabuzarqureshi.github.io/achivex/) |
 
 Additional private work includes `youtube_autopilot`, `EGOM24-News-Publisher`, `Rosta-AI-HRM`, `ai-agent`, and `abuzar-voice-api` — most are Hungarian or personal projects kept private.
+
+## Latest From My Blog
+
+What I learn about cybersecurity, AI and software development while building these projects. [All posts](https://muhammadabuzarqureshi.github.io/blog/) · [RSS](https://muhammadabuzarqureshi.github.io/blog/feed.xml)
+
+- [Running my Rust security tools in the browser](https://muhammadabuzarqureshi.github.io/blog/rust-security-tools-in-the-browser.html)
+- [What 14 login attacks taught me about testing security](https://muhammadabuzarqureshi.github.io/blog/what-14-login-attacks-taught-me.html)
+- [Why NullPath makes every message 1,024 bytes](https://muhammadabuzarqureshi.github.io/blog/hiding-message-size.html)
+- [Where I let AI decide, and where I don't](https://muhammadabuzarqureshi.github.io/blog/where-i-let-ai-decide.html)
+- [How I built a Packet Tracer for aircraft networks](https://muhammadabuzarqureshi.github.io/blog/packet-tracer-for-aircraft.html)
 
 ## Tech Stack
 
@@ -54,5 +65,6 @@ Additional private work includes `youtube_autopilot`, `EGOM24-News-Publisher`, `
 ## Connect
 
 - [Portfolio](https://muhammadabuzarqureshi.github.io)
+- [Blog](https://muhammadabuzarqureshi.github.io/blog/)
 - [LinkedIn](https://linkedin.com/in/muhammad-abu-zar-qureshi)
 - [Email](mailto:abuzarq66@gmail.com)
