@@ -41,13 +41,17 @@ Additional private work includes `youtube_autopilot`, `EGOM24-News-Publisher`, `
 
 ## Latest From My Blog
 
-What I learn about cybersecurity, AI and software development while building these projects. [All posts](https://muhammadabuzarqureshi.github.io/blog/) · [RSS](https://muhammadabuzarqureshi.github.io/blog/feed.xml)
+Proof of learning in cybersecurity, AI and software development, from my own projects. [All posts](https://muhammadabuzarqureshi.github.io/blog/) · [RSS](https://muhammadabuzarqureshi.github.io/blog/feed.xml)
 
+- [Building Rosta: an HR system for Hungarian companies, from CV to payday](https://muhammadabuzarqureshi.github.io/blog/building-rosta-hr-system.html)
+- [CyberSim: attacking an aircraft network in the browser](https://muhammadabuzarqureshi.github.io/blog/packet-tracer-for-aircraft.html)
+- [IFF-Sentinel: hitting my own login code with 14 hostile requests](https://muhammadabuzarqureshi.github.io/blog/what-14-login-attacks-taught-me.html)
+- [What I am learning in cybersecurity right now](https://muhammadabuzarqureshi.github.io/blog/what-i-am-learning-in-cybersecurity.html)
+- [Automating a YouTube channel end-to-end with free AI APIs](https://muhammadabuzarqureshi.github.io/blog/automating-a-youtube-channel.html)
+- [IT operations at a rice mill: ERP, networks and keeping a plant running](https://muhammadabuzarqureshi.github.io/blog/it-operations-at-a-rice-mill.html)
 - [Running my Rust security tools in the browser](https://muhammadabuzarqureshi.github.io/blog/rust-security-tools-in-the-browser.html)
-- [What 14 login attacks taught me about testing security](https://muhammadabuzarqureshi.github.io/blog/what-14-login-attacks-taught-me.html)
 - [Why NullPath makes every message 1,024 bytes](https://muhammadabuzarqureshi.github.io/blog/hiding-message-size.html)
 - [Where I let AI decide, and where I don't](https://muhammadabuzarqureshi.github.io/blog/where-i-let-ai-decide.html)
-- [How I built a Packet Tracer for aircraft networks](https://muhammadabuzarqureshi.github.io/blog/packet-tracer-for-aircraft.html)
 
 ## Tech Stack
 
